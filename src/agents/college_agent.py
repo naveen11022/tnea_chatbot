@@ -5,7 +5,6 @@ from typing import Dict, Any, Optional
 from datetime import datetime
 from threading import Lock
 
-# Configure logging for audit trail (production-safe)
 if not logging.getLogger().handlers:
     logging.basicConfig(
         level=logging.INFO,
